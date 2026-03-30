@@ -1,0 +1,67 @@
+ .main {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 100%;
+     width: 100%;
+
+
+
+ }
+
+ .counter {
+     padding: 20px;
+     border-radius: 10px;
+     background-color: antiquewhite;
+     box-shadow: 0 10px 25px rgb(34, 32, 32);
+     text-align: center;
+     align-items: center;
+     width: 100%;
+     max-width: 400px;
+ }
+
+ .counter h1 {
+     margin-bottom: 1rem;
+     color: #000;
+ }
+
+ .display {
+     font-weight: bold;
+     margin: 1rem 0;
+     font-size: 4rem;
+ }
+
+ .button-group {
+     display: flex;
+     justify-content: center;
+     gap: 1rem;
+     width: 100%;
+
+ }
+
+ .btn {
+     padding: 20px;
+     border-radius: 1rem;
+     border: none;
+     cursor: pointer;
+     transition: all 0.2 ease-in-out;
+     font-size: 1.2rem;
+     width: 100%;
+     max-width: 95%;
+     text-align: center;
+     flex-wrap: wrap;
+
+
+ }
+
+ .btn.increase {
+     background: aqua;
+ }
+
+ .btn.reset {
+     background: rgb(64, 64, 204);
+ }
+
+ .btn.decrease {
+     background: rgb(230, 101, 101);
+ }
